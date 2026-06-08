@@ -1,0 +1,24 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore node modules (if you use Node.js later)
+node_modules/
+
+# Ignore build/output folders (optional)
+dist/
+build/
+
+# Ignore editor folders
+.vscode/
+.idea/
+
+# Ignore OS files
+*.swp
